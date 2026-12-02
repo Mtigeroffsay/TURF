@@ -1,13 +1,32 @@
 # TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents
 
-Anonymous code and derived numerical data for the four-environment manuscript.
-TURF ranks the failure risk of the **aggregated task result**, not the correctness
-of a single execution. This package can reproduce the main comparison offline.
-There are no accounts, private file paths, API keys, or GPU requirements for replay.
+Official implementation and derived numerical data for TURF.
+TURF ranks the failure risk of the **aggregated task result**,
+not the correctness of a single execution. This package can
+reproduce the main comparison offline.
+There are no accounts, private file paths, API keys, or GPU
+requirements for replay.
 
 ## Start here
 
-Use Python 3.11 or newer. From the extracted repository root:
+Use Python 3.11 or newer.
+
+### Data preparation
+
+The numerical data are distributed as `data.zip` for convenient
+download. Before running the reproduction commands, extract the
+archive from the repository root:
+
+```sh
+unzip data.zip
+```
+
+Ensure that the extracted `data/` directory contains the
+`benchmark/`, `exhibits/`, and `support/` subdirectories.
+
+### Setup and reproduction
+
+From the extracted repository root:
 
 ```sh
 python -m venv .venv
